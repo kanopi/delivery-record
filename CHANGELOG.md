@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.2] - 2026-12-04
+
 ### Fixed
 
 - `delivery-record-finalize` and `delivery-record-verify` descriptions no longer contain `<path>`, which plugin validation rejects as an XML tag.
