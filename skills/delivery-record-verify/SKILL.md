@@ -6,8 +6,8 @@ description: |
   fields, checks-value validity (pass|fail|n/a), and the per-activity_type
   required-keys policy. Applies the threshold rule (fail needs a waiver, n/a
   needs a justification) as soft warnings, or hard failures with --strict.
-  Invoke as /delivery-record-verify <path>, or with no path to validate all
-  docs/delivery-records/*.md.
+  Invoke as /delivery-record-verify followed by a record path, or with no
+  path to validate all docs/delivery-records/*.md.
 ---
 
 # Delivery Record Verify
