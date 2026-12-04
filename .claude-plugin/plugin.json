@@ -20,5 +20,6 @@
     "kanopi"
   ],
   "repository": "https://github.com/kanopi/delivery-record",
-  "homepage": "https://kanopi.github.io/delivery-record/"
+  "homepage": "https://kanopi.github.io/delivery-record/",
+  "icon": "./assets/icon.svg"
 }

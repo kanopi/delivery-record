@@ -1,6 +1,6 @@
 {
   "name": "delivery-record",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Schema-typed, human-signed Delivery Records for AI-assisted work. Works in Claude Code, Claude Desktop, and OpenAI Codex.",
   "author": {
     "name": "Kanopi Studios",
@@ -23,6 +23,9 @@
     "shortDescription": "Generate and verify human-signed Delivery Records for AI-assisted work",
     "developerName": "Kanopi Studios",
     "category": "Development",
-    "websiteURL": "https://kanopi.github.io/delivery-record/"
+    "websiteURL": "https://kanopi.github.io/delivery-record/",
+    "brandColor": "#000000",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
   }
 }
