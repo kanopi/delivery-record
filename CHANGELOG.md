@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.1] - 2026-12-04
+
+### Added
+
+- Black document and check mark plugin icon for Codex and Claude directory listings, representing human sign-off.
+
 ## [1.3.0] - 2026-10-27
 
 ### Added
