@@ -3,7 +3,7 @@ name: delivery-record-finalize
 description: |
   Finalize a drafted record after review by adding the named reviewer and two
   checkpoint notes to the draft file. Refuses generic notes, then validates
-  with --strict. Invoke as /delivery-record-finalize <path>.
+  with --strict. Invoke as /delivery-record-finalize followed by the record path.
 ---
 
 # Delivery Record Finalize

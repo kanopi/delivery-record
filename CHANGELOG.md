@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- `delivery-record-finalize` and `delivery-record-verify` descriptions no longer contain `<path>`, which plugin validation rejects as an XML tag.
+
+### Added
+
+- `validate-frontmatter.sh` fails when a skill description contains an XML-like tag, so this is caught in bats and CI before install.
+
 ## [1.3.1] - 2026-12-04
 
 ### Added

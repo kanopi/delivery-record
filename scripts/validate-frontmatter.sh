@@ -167,6 +167,21 @@ for file in skills/*/SKILL.md; do
         fi
     done
 
+    # Plugin validation rejects XML-like tags (such as <path>) in descriptions
+    if tag=$(python3 - "$file" <<'PYEOF'
+import re, sys, yaml
+text = open(sys.argv[1]).read().split("\n---", 1)[0].lstrip("-\n")
+desc = str((yaml.safe_load(text) or {}).get("description", ""))
+m = re.search(r"<[A-Za-z/!][^>]*>", desc)
+print(m.group(0) if m else "")
+sys.exit(0 if m else 1)
+PYEOF
+    ); then
+        echo -e "${RED}✗${NC} Description contains an XML-like tag: $tag"
+        ((errors++))
+        continue
+    fi
+
     # Verify name matches directory
     name=$(get_field_value "$fm" "name")
     if [ "$name" != "$skill_dir" ]; then
